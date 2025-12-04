@@ -1,0 +1,6 @@
+{
+    "get_services": "/api/auth/company/service/",
+    "create_booking": "/api/booking/{company_id}/",
+    "create_payment_link": "/api/finance/create-checkout/",
+    "verify_payment": "/api/finance/payment/{payment_id}/"
+}

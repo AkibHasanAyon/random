@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+openai
+qdrant-client
+tiktoken
+pdfplumber
+mammoth
+pandas
+httpx
+tenacity
+python-multipart
